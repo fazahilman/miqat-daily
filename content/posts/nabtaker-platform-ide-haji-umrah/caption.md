@@ -12,7 +12,7 @@ Yang kami tangkap dari laporan Arab News (1 Des 2026, berdasarkan SPA):
 
 Yang belum jelas: batas waktu, tema kampanye pertama, dan apakah warga negara lain, termasuk Indonesia, bisa ikut.
 
-Geser untuk baca selengkapnya. Sumber ada di slide 5 dan 6.
+Geser untuk baca selengkapnya. Sumber ada di slide 2 dan 5.
 
 Menurut kamu, layanan jemaah apa yang paling perlu diperbaiki? Tulis di komentar 👇
 
